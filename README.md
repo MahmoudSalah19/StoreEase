@@ -1,3 +1,4 @@
+StoreEase
 A simple e-commerce demo project built with **Django**.  
 The project demonstrates how to create a product catalog website with pages for home, products listing, and individual product details.  
 
@@ -24,8 +25,8 @@ The project demonstrates how to create a product catalog website with pages for 
 ## Installation 🚀
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/django-ecommerce-demo.git
-   cd django-ecommerce-demo
+   git clone https://github.com/your-username/StoreEase.git
+   cd StoreEase
 Create and activate a virtual environment:
 
 bash
