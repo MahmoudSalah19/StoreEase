@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Products</h1>
+<p>Here are the products available in our store:</p>
+
+{% for i in pro %}
+    <div class="product-card">
+        <h2>{{ i.name }}</h2>
+        <p>{{ i.description }}</p>
+        <p><strong>Price:</strong> ${{ i.price }}</p>
+        <p><strong>Stock:</strong> {{ i.stock }}</p>
+    </div>
+{% empty %}
+    <p>No products available at the moment.</p>
+{% endfor %}
+{% endblock content %}

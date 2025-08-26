@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <section style="padding: 20px;">
+        <h1>Welcome to MyProject 🎉</h1>
+        <p>
+            This is a simple Django project built to demonstrate how to structure templates,
+            static files, and dynamic content. You can navigate through the pages using the
+            menu above.
+        </p>
+
+        <hr>
+
+        <h2>About Us</h2>
+        <p>
+            We are a demo company providing high-quality products at affordable prices.
+            This website showcases how Django can be used to create dynamic and
+            professional web applications.
+        </p>
+
+        <h2>What You Can Do</h2>
+        <ul>
+            <li>Browse all products on the <a href="{% url 'products' %}">Products Page</a></li>
+            <li>View details of a specific product</li>
+            <li>Learn how to use Django templates and static files</li>
+        </ul>
+
+        <h2>Latest News</h2>
+        <p>
+            🚀 Our website is live! We’re adding more features soon like authentication,
+            contact forms, and product categories. Stay tuned!
+        </p>
+
+        <hr>
+
+        <h2>Contact</h2>
+        <p>
+            📧 Email: info@myproject.com  
+            ☎ Phone: +20 123 456 789
+        </p>
+    </section>
+{% endblock content %}
